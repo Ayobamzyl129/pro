@@ -1,0 +1,4 @@
+
+fulnameError(textContent)
+alert
+mysbmitButton
